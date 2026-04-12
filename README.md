@@ -16,9 +16,6 @@
   </br> 
   </br>
   </br>
-  현재 tossCX의 CX Product Team에서
-  Frontend 개발을 하고 있고 </br>
-  인터널 제품들 개발 및 유지보수 중입니다.
   </br>
   </br>
   </br>
