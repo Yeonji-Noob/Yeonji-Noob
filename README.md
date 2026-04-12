@@ -26,9 +26,13 @@
   </br>
 
   <h3>🍕🍕 Experience 🍕🍕</h3>
-  
+
   <img src="https://static.toss.im/tds/favicon/favicon-16x16.png">
-  TossCX _ Frontend Ops Developer (CX Product Team) <sub>(2024.06 ~ present)</sub>
+  Viva Republica(Toss) _ Frontend Ops Developer (CX Tribe - CX Platform Team) <sub>(2025.07 ~ present)</sub>
+  </br>
+  </br>
+  <img src="https://static.toss.im/tds/favicon/favicon-16x16.png">
+  TossCX _ Frontend Ops Developer (CX Product Team) <sub>(2024.06 ~ 2025.07)</sub>
   </br>
   </br>
   <img src="https://static.toss.im/tds/favicon/favicon-16x16.png">
